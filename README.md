@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I am Caleb Ikenna 
+I am a Product Manager, I am interested in identifying problems, defining solutions and working with cross-functional teams to develop meaningful products. I translate ideas into actionable product plans, coordinate teams, track progress and ensure that product development remains focused on user needs and business objectives.
 
-<!--
-**Sir-Khay/Sir-Khay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## My Projects
+### [VoltEdge]([url](https://github.com/Progress21-tech/VoltEdge)) (Power utility management)
+Role: Product Manager & Idea Conceiver.
+### [QueueD]([url](https://www.figma.com/design/pPitwVv3BvifBOvckf47zh/QueueD-Wireframe?node-id=0-1&m=dev&t=i5dQKQ9AdSPdI5dA-1)) (Queue management and service efficiency)
+Role: Team Lead & Idea Conceiver.
 
-Here are some ideas to get you started:
+## Skills & Tools
+- Product strategy and road-mapping
+- Product research
+- Product Requirements Documentation
+- Team coordination
+- Notion
+- Jira
+- Figma
+- GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect with me
+[LinkedIn](www.linkedin.com/in/caleb-ikenna)
